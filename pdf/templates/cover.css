@@ -1,0 +1,181 @@
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+
+/* FORCE WHITE */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff !important;
+  font-family: "Poppins", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+.page-container {
+  width: 210mm;
+  height: 297mm;
+  position: relative;
+  overflow: hidden;
+  background: #ffffff !important;
+  page-break-after: always;
+  margin: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Banner */
+.header-banner {
+  height: 120mm;
+  background-image: url("__ASSETS_BASE__pdf/assets/images/cover-banner.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 15mm;
+}
+
+/* Logo */
+.logo-box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #F9A825;
+  padding: 8mm 12mm;
+  border-bottom-right-radius: 25mm;
+  color: #fff;
+  z-index: 10;
+}
+
+.logo-text {
+  font-weight: 700;
+  font-size: 18pt;
+  letter-spacing: 2pt;
+  margin: 0;
+  line-height: 1;
+}
+
+.logo-subtext {
+  font-size: 8pt;
+  letter-spacing: 3pt;
+  margin: 2mm 0 0 0;
+}
+
+/* Title */
+.header-title {
+  color: #fff;
+  text-align: center;
+  text-shadow: 0 1mm 2mm rgba(0,0,0,0.25);
+}
+
+.main-title {
+  font-size: 52pt;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1;
+  letter-spacing: -1pt;
+}
+
+.sub-title {
+  font-size: 12pt;
+  font-weight: 600;
+  letter-spacing: 2pt;
+  margin-top: 2mm;
+  text-transform: uppercase;
+}
+
+/* Orange Bar */
+.orange-bar {
+  background-color: #F9A825;
+  color: #0F3333;
+  padding: 3.5mm 0;
+  text-align: center;
+  font-size: 7.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5pt;
+}
+
+/* Body */
+.body-content {
+  background-color: #0F3333;
+  height: 167mm; /* 297 - 120 - orange bar approx */
+  padding: 8mm 18mm;
+  color: #fff;
+  position: relative;
+}
+
+/* Text blocks */
+.salutation { font-size: 18pt; font-weight: 700; margin-bottom: 5mm; }
+.greeting { font-size: 12pt; margin-bottom: 8mm; }
+
+.message {
+  font-size: 10.5pt;
+  line-height: 1.6;
+  margin-bottom: 6mm;
+  max-width: 160mm;
+  opacity: 1;
+}
+
+/* Grid */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 5mm 5mm;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 8mm;
+  margin-bottom: 8mm;
+}
+
+.info-item label {
+  display: block;
+  font-size: 9pt;
+  margin-bottom: 2mm;
+  opacity: 0.75;
+}
+
+.info-item .value {
+  display: block;
+  font-size: 16pt;
+  font-weight: 600;
+}
+
+/* Price box */
+.price-container {
+  background-color: rgba(255,255,255,0.05);
+  border-radius: 8mm;
+  padding: 5mm 8mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid rgba(255,255,255,0.1);
+  max-width: 140mm;
+  margin-left: auto;
+}
+
+.price-label {
+  font-size: 10pt;
+  font-style: italic;
+  margin-bottom: 2mm;
+  display: block;
+  opacity: .85;
+}
+
+.price-main { font-size: 22pt; font-weight: 800; margin: 1mm 0; }
+.price-gst { font-size: 10pt; font-style: italic; opacity: .75; }
+
+/* Footer */
+.footer {
+  position: absolute;
+  bottom: 10mm;
+  left: 18mm;
+  right: 18mm;
+  display: flex;
+  justify-content: space-between;
+  font-size: 8pt;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 5mm;
+  opacity: .85;
+}

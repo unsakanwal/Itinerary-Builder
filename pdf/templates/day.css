@@ -1,0 +1,233 @@
+@page { size: A4; margin: 0; }
+
+.a4-page {
+  width: 210mm;
+  height: 297mm;
+  background: #ffffff !important;
+  margin: 0 !important;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  page-break-after: always;
+  box-shadow: none !important;
+}
+
+/* Header */
+.header { display: flex; height: 25mm; width: 100%; }
+
+.header-left {
+  background: #f3a825;
+  width: 130mm;
+  padding: 5mm 10mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.header-left h1 {
+  color: #fff;
+  margin: 0;
+  font-size: 22pt;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5mm;
+}
+
+.header-left p {
+  color: #fff;
+  margin: 1mm 0 0 0;
+  font-size: 7pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5mm;
+  opacity: .9;
+}
+
+.header-right {
+  width: 80mm;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  padding-right: 10mm;
+}
+
+.header-right h2 {
+  color: #113d3c;
+  margin: 0;
+  font-size: 16pt;
+  font-weight: 700;
+  letter-spacing: 1.5mm;
+  text-transform: uppercase;
+}
+
+.header-right p {
+  color: #666;
+  margin: 1mm 0 0 0;
+  font-size: 7pt;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1mm;
+}
+
+/* Section Bar */
+.section-bar {
+  background: #4d6d6c;
+  margin: 5mm 10mm;
+  height: 12mm;
+  border-radius: 2mm;
+  display: flex;
+  align-items: center;
+  padding: 0 5mm;
+  position: relative;
+}
+
+.section-bar::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 2mm;
+  bottom: 2mm;
+  width: 1.5mm;
+  background: #113d3c;
+  border-radius: 1mm;
+}
+
+.section-bar h3 {
+  color: #fff;
+  margin: 0;
+  font-size: 14pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5mm;
+  margin-left: 3mm;
+}
+
+/* Day Header */
+.day-header {
+  padding: 5mm 10mm;
+  display: flex;
+  align-items: center;
+  gap: 5mm;
+  background: #ffffff;
+}
+
+.day-badge {
+  background: #113d3c;
+  width: 20mm;
+  height: 20mm;
+  border-radius: 5mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #f3a825;
+  flex-shrink: 0;
+}
+
+.day-badge .number { font-size: 28pt; font-weight: 800; line-height: 1; }
+.day-badge .text { font-size: 8pt; font-weight: 700; text-transform: uppercase; }
+
+.day-info { display: flex; flex-direction: column; }
+
+.day-date {
+  font-size: 10pt;
+  font-weight: 700;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 1mm;
+}
+
+.day-title {
+  font-size: 14pt;
+  font-weight: 800;
+  color: #113d3c;
+  text-transform: uppercase;
+}
+
+/* Hero Image */
+.hero-image { width: 100%; height: 65mm; overflow: hidden; }
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Activities */
+.activities-container {
+  padding: 8mm 15mm;
+  background: #ffffff !important;
+}
+
+.activities-container h4 {
+  font-size: 16pt;
+  font-weight: 800;
+  color: #113d3c;
+  text-transform: uppercase;
+  margin: 0 0 4mm 0;
+}
+
+.activities-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.activities-list li {
+  position: relative;
+  padding-left: 5mm;
+  font-size: 9.5pt;
+  color: #222 !important;
+  line-height: 1.6;
+  margin-bottom: 3mm;
+}
+
+.activities-list li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #113d3c;
+  font-weight: bold;
+}
+
+.overnight-stay {
+  margin-top: 6mm;
+  font-size: 10pt;
+  font-weight: 600;
+  color: #113d3c;
+}
+
+/* Footer */
+.footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 12mm;
+  border-top: 0.2mm solid #eee;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10mm;
+  box-sizing: border-box;
+}
+
+.footer-left { display: flex; align-items: center; gap: 2mm; }
+
+.whatsapp-icon {
+  width: 5mm;
+  height: 5mm;
+  background: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 3mm;
+}
+
+.footer-text { font-size: 8pt; font-weight: 600; color: #113d3c; }
+.footer-right { display: flex; gap: 8mm; }
+.footer-link { font-size: 7.5pt; font-weight: 600; color: #113d3c; text-decoration: none; }

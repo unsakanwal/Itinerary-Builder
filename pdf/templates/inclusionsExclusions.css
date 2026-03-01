@@ -1,0 +1,60 @@
+@page { size: A4; margin: 0; }
+
+.inc-exc-page {
+  width: 210mm;
+  height: 297mm;
+  background: #ffffff !important;
+  margin: 0 !important;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  page-break-after: always;
+}
+
+.inc-exc-page .header { display:flex; height:25mm; width:100%; }
+.inc-exc-page .header-left { background:#f3a825; width:130mm; padding:5mm 10mm; display:flex; flex-direction:column; justify-content:center; }
+.inc-exc-page .header-left h1 { color:#fff; margin:0; font-size:22pt; font-weight:800; text-transform:uppercase; }
+.inc-exc-page .header-left p { color:#fff; margin:1mm 0 0 0; font-size:7pt; font-weight:700; text-transform:uppercase; }
+.inc-exc-page .header-right { width:80mm; background:#fff; display:flex; flex-direction:column; justify-content:center; align-items:flex-end; padding-right:10mm; }
+.inc-exc-page .header-right h2 { color:#113d3c; margin:0; font-size:16pt; font-weight:700; letter-spacing:1.5mm; text-transform:uppercase; }
+.inc-exc-page .header-right p { color:#666; margin:1mm 0 0 0; font-size:7pt; font-weight:600; text-transform:uppercase; }
+
+.inc-exc-page .section-bar { background:#4d6d6c; margin:5mm 10mm; height:12mm; border-radius:2mm; display:flex; align-items:center; padding:0 5mm; position:relative; }
+.inc-exc-page .section-bar::before { content:''; position:absolute; left:0; top:2mm; bottom:2mm; width:1.5mm; background:#113d3c; border-radius:1mm; }
+.inc-exc-page .section-bar h3 { color:#fff; margin:0; font-size:14pt; font-weight:700; text-transform:uppercase; margin-left:3mm; }
+
+.inc-exc-page .content-container { padding: 5mm 15mm; background:#ffffff !important; }
+
+.inc-exc-page .section-title {
+  font-size: 16pt;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 6mm 0 3mm 0;
+  padding-bottom: 2mm;
+  border-bottom: 0.5mm solid #eee;
+}
+
+.inc-exc-page .inclusions-title { color: #113d3c; }
+.inc-exc-page .exclusions-title { color: #c0392b; }
+
+.inc-exc-page .list-container ul { margin:0; padding:0; list-style:none; }
+.inc-exc-page .list-container li {
+  position: relative;
+  padding-left: 5mm;
+  font-size: 9.5pt;
+  color: #222 !important;
+  line-height: 1.7;
+  margin-bottom: 1.5mm;
+}
+.inc-exc-page .list-container li::before { content:'•'; position:absolute; left:0; color:#113d3c; font-weight:bold; }
+
+.inc-exc-page .footer {
+  position:absolute; bottom:0; width:100%; height:12mm;
+  border-top:0.2mm solid #eee; background:#fff;
+  display:flex; align-items:center; justify-content:space-between; padding:0 10mm; box-sizing:border-box;
+}
+.inc-exc-page .footer-left { display:flex; align-items:center; gap:2mm; }
+.inc-exc-page .footer-right { display:flex; gap:8mm; }
+.inc-exc-page .footer-text { font-size:8pt; font-weight:600; color:#113d3c; }
+.inc-exc-page .footer-link { font-size:7.5pt; font-weight:600; color:#113d3c; }
+.inc-exc-page .whatsapp-icon { width:5mm; height:5mm; background:#25d366; border-radius:50%; display:flex; align-items:center; justify-content:center; color:#fff; font-size:3mm; }

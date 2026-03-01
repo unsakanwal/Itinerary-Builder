@@ -1,0 +1,23 @@
+@page { size: A4; margin: 0; }
+
+.ty-page {
+  width:210mm; height:297mm;
+  background:#0F3333 !important;
+  margin:0 !important; position:relative; overflow:hidden;
+  box-sizing:border-box; page-break-after:always;
+  display:flex; flex-direction:column; justify-content:center; align-items:center;
+}
+
+.thank-you-container { text-align:center; }
+.thank-you-title { color:#ffffff; font-size:72pt; font-weight:900; margin:0; letter-spacing:-2pt; }
+.thank-you-sub { color:#ffffff; font-size:12pt; font-weight:600; letter-spacing:4pt; text-transform:uppercase; margin:4mm 0 0 0; }
+
+.footer-elements {
+  position:absolute; bottom:15mm; left:0; right:0;
+  display:flex; justify-content:center; align-items:center; gap:10mm;
+}
+.footer-item { display:flex; align-items:center; gap:2mm; color:#fff; font-size:10pt; }
+.contact-badge { background:#f3a825; color:#fff; font-weight:700; font-size:10pt; padding:2mm 6mm; border-radius:5mm; }
+
+.curly-arrow { position:absolute; bottom:20mm; left:15mm; width:20mm; height:20mm; }
+.hiker-illustration { position:absolute; bottom:10mm; right:10mm; width:35mm; height:auto; }
